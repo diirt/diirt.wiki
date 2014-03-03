@@ -3,6 +3,12 @@
 ## Development and release cycle
 The main source repositories for epics-util/pvmanager/graphene will stay on SourceForge until May. At that point they will migrate into a single github repository, with 3 main subdirectories.
 
+We'll try to have a release every one or two months, so please keep the trunk in a releasable state (e.g. no broken build and unit tests should pass). Releases are planned through the github issue tracker. On the [main website](http://diirt.org/), we have a dashboard with the issues scheduled for the next release.
+
+When you are working on a task that is not going to be ready for next release, please tag the issue as "ongoing". For repository, you have the following options:
+* if the change does not impact current code (e.g. you are adding a formula, a datasource, a service, ...), we strongly encourage to work on the main branch and make sure the new addition is "dormant", not included in the standard setup
+* if the change does impact current code (e.g. extensive refactoring, non compatible changes), then create a branch. In this case, you will not get the automatic CS-Studio integration.
+
 ## Testing tools
 The main goal is to be able to test the whole framework automatically. The side goal is to make sure that the tools in pvmanager-sample are enough for interactive debugging. You are encouraged to:
 * Write unit tests

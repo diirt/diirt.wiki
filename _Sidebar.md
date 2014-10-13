@@ -1,3 +1,3 @@
 Specs
-* [[WebPods protocol|JSON-serialization-for-vTypes-v1]]
-* [[JSON vType serialization|WebPods-Protocol-Specification-v1]]
+* [[WebPods protocol|WebPods-Protocol-Specification-v1]]
+* [[JSON vType serialization|JSON-serialization-for-vTypes-v1]]

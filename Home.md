@@ -1,3 +1,4 @@
+# diirt: Data Integration In Real-Time
 ## Overview
 The overall project aims to provide a platform to gather data from multiple sources (control system, web, databases, ...) in real-time, aggregate them, and serve them either through UI or programmatic access. The overall platform is divided into the following main components:
 * util - basic Java utilities; stop gaps solutions until better standards arise (e.g. Timestamps before javax.time, privitive collections, ...)

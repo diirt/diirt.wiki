@@ -1,5 +1,3 @@
-# JSON serialization for vTypes version 1
-
 ## Introduction
 
 This document describes the serialization to JSON of vTypes as provided by this library. The purpose of the JSON serialization is to interoperate with different domains, such as web services/sockets and python scripting.

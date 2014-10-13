@@ -1,0 +1,132 @@
+# WebPods protocol specification version 1
+## Introduction
+
+WARNING: this is still a draft. The specification is not yet considered finished. It will be complete only when a fully tested end-to-end system has proved to work with reasonable performance.
+
+This document specifies the communication protocol used by the Web Protocol Oriented Distribution Service. The protocol is built on top of web sockets, and it specifies the payload transmitted by the client and the service. All payloads are JSON serialization of messages.
+Related documents
+
+This is a list of related specifications we looked at before putting together this document
+
+    Proposed extensions to websockets
+    WebPDA specification
+    STOMP specification
+
+### AuthZ/AuthN
+
+The plan is to use plain wss:// for authentication. For authorization, a configuration file will determine which channels are authorized based on:
+
+* Channel name
+* Client IP address
+* Username (as defined by wss authentication)
+* Role (as defined by web container)
+* Group (as defined by PAM in case of UNIX authentication)
+
+## Connection
+### Connect
+
+The connection/disconnection to the web sockets corresponds to the initialization/recycling of the pvmanager session. Session is started by connecting to the URL:
+
+    ws://[server]/webpods/socket?[connPar1]=[value1]&...
+
+Parameters to the connection are encoded in http request parameters. Valid connection parameters:
+
+
+Name       | Value        | Default | Description
+---------- | ------------ | ------- | ---------------
+updateRate | number in ms | 1000 ms | Max rate to send updates to the client for each pv
+
+### Disconnect
+
+On WS disconnection, the session is closed and all open pvs are automatically closed.
+
+## Messages
+
+All messages are JSON objects, passed as WS text messages.
+
+### Subscribe
+
+Subscribe is a WS text message sent by the client to open a pv.
+
+    {
+        “message” : “subscribe”,
+        “id” : [unique-id-integer],
+        “pv” : [pv-formula-string],
+        (optional) “type” : [expected-value-type-string],
+        (optional) “maxRate” : [max-rate-ms-integer]
+        (optional) “readOnly” : [boolean]
+    }
+
+The id must be unique, and will be used in responses to identify the subscription. If the same id is reused, an error message will be sent to the same id. Type, maxRate and readOnly are optional. readOnly is true by default. default type is “anything”, whatever the pv is. Default maxRate is the one specified at connection.
+
+All values (instead of latest value only) is tentatively a formula function (need to double check how to do it).
+
+### Unsubscribe
+
+Unsubcribe is a WS text message sent by the client to close a pv.
+
+    {
+        “message” : “unsubscribe”,
+        “id” : [unique-id-integer],
+    } 
+
+### Event
+
+Event is a WS text message sent by the server to notify of a pv change.
+
+    {
+        “message” : “event”,
+        “id” : [unique-id-integer],
+        “type” : “connection”,
+        “connected” : true,
+        “writeConnected” : false
+    }
+    {
+        “message” : “event”,
+        “id” : [unique-id-integer],
+        “type” : ”value”,
+        “value” : [json-value]
+    }
+    {
+        “message” : “event”,
+        “id” : [unique-id-integer],
+        “type” : ”error”,
+        “error” : [message-string]
+    }
+    {
+        “message” : “event”,
+        “id” : [unique-id-integer],
+        “type” : ”writeCompleted”,
+        “successful” : [boolean],
+        “error” : [possible-error-string]
+    }
+
+Future: combine the events into one message?
+
+### Write
+
+Write is a WS text message sent by the client to modify a value of a pv.
+
+    {
+        “message” : “write”,
+        “id” : [unique-id-integer],
+        “value” : [json-value]
+    }
+
+### Pause
+
+Write is a WS text message sent by the client to stop notification for a pv.
+
+    {
+        “message” : “pause”,
+        “id” : [unique-id-integer],
+    }
+
+### Resume
+
+Write is a WS text message sent by the client to resume notification for a pv.
+    {
+        “message” : “resume”,
+        “id” : [unique-id-integer],
+    }
+

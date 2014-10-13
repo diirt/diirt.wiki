@@ -1,4 +1,3 @@
-# WebPods protocol specification version 1
 ## Introduction
 
 WARNING: this is still a draft. The specification is not yet considered finished. It will be complete only when a fully tested end-to-end system has proved to work with reasonable performance.

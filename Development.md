@@ -1,7 +1,7 @@
 # Information for committers
 
 ## Development and release cycle
-The main source repositories for epics-util/pvmanager/graphene will stay on SourceForge until May. At that point they will migrate into a single github repository, with 3 main subdirectories.
+All repositories are on github. There is plan to migrate into a single github repository, with 3 main subdirectories.
 
 We'll try to have a release every one or two months, so please keep the trunk in a releasable state (e.g. no broken build and unit tests should pass). Releases are planned through the github issue tracker. On the [main website](http://diirt.org/), we have a dashboard with the issues scheduled for the next release.
 

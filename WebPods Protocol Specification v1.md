@@ -124,6 +124,7 @@ Write is a WS text message sent by the client to stop notification for a pv.
 ### Resume
 
 Write is a WS text message sent by the client to resume notification for a pv.
+
     {
         “message” : “resume”,
         “id” : [unique-id-integer],

@@ -1,6 +1,6 @@
 ## Introduction
 
-WARNING: this is still a draft. The specification is not yet considered finished. It will be complete only when a fully tested end-to-end system has proved to work with reasonable performance.
+WARNING: this is still a draft. The specification is not yet considered finished. It will be complete only when a fully tested end-to-end system has proved to work with reasonable performance. NYI stands for Not Yet Implemented.
 
 This document specifies the communication protocol used by the Web Protocol Oriented Distribution Service. The protocol is built on top of web sockets, and it specifies the payload transmitted by the client and the service. All payloads are JSON serialization of messages.
 Related documents
@@ -13,7 +13,7 @@ This is a list of related specifications we looked at before putting together th
 
 ### AuthZ/AuthN
 
-The plan is to use plain wss:// for authentication. For authorization, a configuration file will determine which channels are authorized based on:
+(NYI) The plan is to use plain wss:// for authentication. For authorization, a configuration file will determine which channels are authorized based on:
 
 * Channel name
 * Client IP address
@@ -33,7 +33,7 @@ Parameters to the connection are encoded in http request parameters. Valid conne
 
 Name       | Value        | Default | Description
 ---------- | ------------ | ------- | ---------------
-updateRate | number in ms | 1000 ms | Max rate to send updates to the client for each pv
+updateRate (NYI) | number in ms | 1000 ms | Max rate to send updates to the client for each pv
 
 ### Disconnect
 

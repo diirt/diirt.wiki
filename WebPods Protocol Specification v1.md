@@ -51,7 +51,7 @@ Subscribe is a WS text message sent by the client to open a pv.
         “message” : “subscribe”,
         “id” : [unique-id-integer],
         “pv” : [pv-formula-string],
-        (optional) “type” : [expected-value-type-string],
+        (optional, NYI) “type” : [expected-value-type-string],
         (optional) “maxRate” : [max-rate-ms-integer]
         (optional) “readOnly” : [boolean]
     }

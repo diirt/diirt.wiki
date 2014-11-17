@@ -65,7 +65,7 @@ All message include a "message" field with the name of the message. In the futur
 
 #### Subscribe
 
-Client to server message. A client can subscribe to a channel by sending the server a subscribe message formatted as follows:
+A client can subscribe to a channel by sending the server a subscribe message formatted as follows:
 
     {
         “message” : “subscribe”,
@@ -76,22 +76,58 @@ Client to server message. A client can subscribe to a channel by sending the ser
         (optional) “readOnly” : [boolean]
     }
 
-The id must be unique, and will be used in responses to identify the subscription. If the same id is reused, an error message will be sent to the same id. Type, maxRate and readOnly are optional. readOnly is true by default. default type is “anything”, whatever the pv is. Default maxRate is the one specified at connection.
+After receipt of this message, the server will start sending a stream of "event" messages, with connection/value/error notifications with the same id. The client-side generated id is used to guarantee correct matching between the subscription request and the events that follow it. While the id must be unique, it need not be sequential (the intent is to simplify the client in multi-threaded application, not to encourage non sequential id creation). (NYI) If the request uses the same id for a current subscription, an error message will be sent on the same id and the subscribe will have no effect (i.e. the previous channel is the one open). If the request uses the same id for a terminated subscription (i.e. unsubscribe was successfully called), no error is given and the channel is open normally (the intent is to avoid wasting server resources in id tracking, not to encourage the use of old ids).
 
-All values (instead of latest value only) is tentatively a formula function (need to double check how to do it).
+Type, maxRate and readOnly are optional. readOnly is true by default. type is “anything”, as given by the channel. Default maxRate is the one specified at connection.
 
-### Unsubscribe
+Multiple subscriptions to the same channel are allowed and they result in multiple independent streams.
 
-Unsubcribe is a WS text message sent by the client to close a pv.
+(NOTE: we still need to settle on how the all values between notifications are sent. The preference would be to use a function, instead of an optional parameter. This, though, may mean extra configuration steps)
+
+#### Unsubscribe
+
+A client can, at any moment, unsubscribe from a channel by sending the server an unsubscribe message formatted as follows:
 
     {
         “message” : “unsubscribe”,
         “id” : [unique-id-integer],
     } 
 
-### Event
+The id must match the one used during subscription. (NYI) If the channel was already unsubscribe, or it was never subscribed in the first place, an error event is sent.
 
-Event is a WS text message sent by the server to notify of a pv change.
+#### Write
+
+Write is a WS text message sent by the client to modify a value of a pv.
+
+    {
+        “message” : “write”,
+        “id” : [unique-id-integer],
+        “value” : [json-value]
+    }
+
+#### Pause
+
+Write is a WS text message sent by the client to stop notification for a pv.
+
+    {
+        “message” : “pause”,
+        “id” : [unique-id-integer],
+    }
+
+#### Resume
+
+Write is a WS text message sent by the client to resume notification for a pv.
+
+    {
+        “message” : “resume”,
+        “id” : [unique-id-integer],
+    }
+
+### Server to client messages
+
+#### Event
+
+Events are sent from the server to inform the client of channel updates. The form of the message is one of the following:
 
     {
         “message” : “event”,
@@ -120,34 +156,4 @@ Event is a WS text message sent by the server to notify of a pv change.
         “error” : [possible-error-string]
     }
 
-Future: combine the events into one message?
-
-### Write
-
-Write is a WS text message sent by the client to modify a value of a pv.
-
-    {
-        “message” : “write”,
-        “id” : [unique-id-integer],
-        “value” : [json-value]
-    }
-
-### Pause
-
-Write is a WS text message sent by the client to stop notification for a pv.
-
-    {
-        “message” : “pause”,
-        “id” : [unique-id-integer],
-    }
-
-### Resume
-
-Write is a WS text message sent by the client to resume notification for a pv.
-
-    {
-        “message” : “resume”,
-        “id” : [unique-id-integer],
-    }
-
-
+(Future: combine the events into one message?)

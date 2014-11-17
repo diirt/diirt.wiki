@@ -4,7 +4,7 @@ WARNING: this is still a draft. The specification is not yet considered finished
 
 The Web PODS (Protocol Oriented Distribution Service) protocol is based on Web Sockets, and aims to provide  real-time publish/subscribe communication.
 
-A client connects to the server by creating a Web Socket **session**, and within that session can subscribe to as many **channel**s as it wants. Each channel represents a self-consistent piece of information (i.e. current readout, voltage setpoint, a historical time series, ...) identified by a **unique channel name**. The server configuration allows to map channel names to different protocols (ca, pva, file, ...) or to formulas.
+A client connects to the server by creating a Web Socket **session**, and within that session can subscribe to as many **channels** as it wants. Each channel represents a self-consistent piece of information (i.e. current readout, voltage setpoint, a historical time series, ...) identified by a **unique channel name**. The server configuration allows to map channel names to different protocols (ca, pva, file, ...) or to formulas.
 
 All messages and payloads are serialized through JSON for increased compatibility. The protocol allows the possibility that, in the future, some form of binary serialization will also be supported. This can be achieved by a future option at session creation.
 

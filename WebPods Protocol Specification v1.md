@@ -59,7 +59,7 @@ Once a session is established, the client and the server can start exchanging me
 
 All message include a "message" field with the name of the message. In the future, the protocol can be extended by adding new messages. Since the communication is not symmetric, we distinguish between messages that the client can send to the server, and messages that the server can send to the client.
 
-(NYI) If the server receives a malformed message (i.e. unsupported message name, missing mandatory parameters, ...), it will reply with an "error" message.
+If the server receives a malformed message (i.e. unsupported message name, missing mandatory parameters, ...), it will reply with an "error" event message. If the id is missing, or if the whole message is not parseable, '-1' will be used as an id.
 
 ### Client to server messages
 

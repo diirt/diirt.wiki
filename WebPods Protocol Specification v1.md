@@ -2,7 +2,7 @@ WARNING: this is still a draft. The specification is not yet considered finished
 
 ## Introduction
 
-The Web PODS (Protocol Oriented Distribution Service) protocol is based on Web Sockets, and aims to provide  real-time publish/subscribe communication.
+The Web PODS (Protocol Oriented Distribution Service) protocol is based on WebSockets, and aims to provide  real-time publish/subscribe communication.
 
 A client connects to the server by creating a Web Socket **session**, and within that session can subscribe to as many **channels** as it wants. Each channel represents a self-consistent piece of information (i.e. current readout, voltage setpoint, a historical time series, ...) identified by a **unique channel name**. The server configuration allows to map channel names to different protocols (ca, pva, file, ...) or to formulas.
 
@@ -11,29 +11,24 @@ All messages and payloads are serialized through JSON for increased compatibilit
 ### Related documents
 
 Related specifications we reviewed before compiling this specification:
-* [Proposed extensions to websockets](http://tools.ietf.org/html/draft-tamplin-hybi-google-mux-03)
+* [WebSockect specification] (https://tools.ietf.org/html/rfc6455)
+* [Proposed extensions to WebSockets](http://tools.ietf.org/html/draft-tamplin-hybi-google-mux-03)
 * [WebPDA specification](http://webpda.org/documentation/Specification.html)
 * [STOMP specification](http://stomp.github.io/stomp-specification-1.1.html)
 
-## AuthZ/AuthN
+## Session
 
-(NYI) The plan is to use plain wss:// for authentication. For authorization, a configuration file will determine which channels are authorized based on:
+The duration of a session coincides with the duration of a WebSocket session, therefore the creation/destruction coincide with the connection/disconnection.
 
-* Channel name
-* Client IP address
-* Username (as defined by wss authentication)
-* Role (as defined by web container)
-* Group (as defined by PAM in case of UNIX authentication)
-
-## Connection
 ### Connect
 
-The connection/disconnection to the web sockets corresponds to the initialization/recycling of the pvmanager session. Session is started by connecting to the URL:
+A session is started by connecting to the URL of the format:
 
-    ws://[server]/webpods/socket?[connPar1]=[value1]&...
+    ws://[server]/web-pods/socket?[connPar1]=[value1]&...
 
-Parameters to the connection are encoded in http request parameters. Valid connection parameters:
+The actual location of the socket will depend on the deployment: here it is assumed to be deployed under the "web-pods" server directory.
 
+Parameters to the connection are encoded in http request parameters, and they provide a mechanism of future expansion of the protocol. Valid connection parameters:
 
 Name       | Value        | Default | Description
 ---------- | ------------ | ------- | ---------------
@@ -41,7 +36,18 @@ updateRate (NYI) | number in ms | 1000 ms | Max rate to send updates to the clie
 
 ### Disconnect
 
-On WS disconnection, the session is closed and all open pvs are automatically closed.
+On WS disconnection, the session is closed and all open channels are automatically closed.
+
+### Security (AuthZ/AuthN)
+
+Secure communication is provided by the use of wss://, which also includes authentication. (NOTE: From preliminary tests, we have seen that browsers provide little support for authentication for web sockets. When connecting to a secured socket that requires BASIC authentication, the common behavior seems to not be to prompt the user for credentials, but to simply fail.)
+
+(NYI) For authorization, a configuration file will allow to specify which channels are authorized based on:
+* Channel name
+* Client IP address
+* Username (as defined by wss authentication)
+* Role (as defined by web container)
+* Group (as defined by PAM in case of UNIX authentication)
 
 ## Messages
 
@@ -133,4 +139,5 @@ Write is a WS text message sent by the client to resume notification for a pv.
         “message” : “resume”,
         “id” : [unique-id-integer],
     }
+
 

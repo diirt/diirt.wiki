@@ -8,15 +8,14 @@ A client connects to the server by creating a Web Socket **session**, and within
 
 All messages and payloads are serialized through JSON for increased compatibility. The protocol allows the possibility that, in the future, some form of binary serialization will also be supported. This can be achieved by a future option at session creation.
 
-Related documents
+### Related documents
 
-This is a list of related specifications we looked at before putting together this document
+Related specifications we reviewed before compiling this specification:
+* [Proposed extensions to websockets](http://tools.ietf.org/html/draft-tamplin-hybi-google-mux-03)
+* [WebPDA specification](http://webpda.org/documentation/Specification.html)
+* [STOMP specification](http://stomp.github.io/stomp-specification-1.1.html)
 
-    Proposed extensions to websockets
-    WebPDA specification
-    STOMP specification
-
-### AuthZ/AuthN
+## AuthZ/AuthN
 
 (NYI) The plan is to use plain wss:// for authentication. For authorization, a configuration file will determine which channels are authorized based on:
 

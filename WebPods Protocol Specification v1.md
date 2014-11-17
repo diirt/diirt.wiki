@@ -49,18 +49,28 @@ Secure communication is provided by the use of wss://, which also includes authe
 * Role (as defined by web container)
 * Group (as defined by PAM in case of UNIX authentication)
 
+### Keep alive and reconnects
+
+(NYI) We current plan to use the standard ping/pong mechanism of WebSockets to implement keep alive messages. (NOTE: while researching, we discovered that the ping/pong mechanism has some limitation. The browser implementations of WebSocket clients do not seem to implement the "send ping". No client implementation allows the notification for received pong, which means that the client will have to implement it's own mechanism as well.)
+
 ## Messages
 
-All messages are JSON objects, passed as WS text messages.
+Once a session is established, the client and the server can start exchanging messages. All messages are JSON objects, passed as WebSocket text messages. This means that, in general, messages are verbose, but all major languages provide parsers out of the box. The tradeoff is therefore to increased compatibility than performance.
 
-### Subscribe
+All message include a "message" field with the name of the message. In the future, the protocol can be extended by adding new messages. Since the communication is not symmetric, we distinguish between messages that the client can send to the server, and messages that the server can send to the client.
 
-Subscribe is a WS text message sent by the client to open a pv.
+(NYI) If the server receives a malformed message (i.e. unsupported message name, missing mandatory parameters, ...), it will reply with an "error" message.
+
+### Client to server messages
+
+#### Subscribe
+
+Client to server message. A client can subscribe to a channel by sending the server a subscribe message formatted as follows:
 
     {
         “message” : “subscribe”,
         “id” : [unique-id-integer],
-        “pv” : [pv-formula-string],
+        “channel” : [channel-name],
         (optional, NYI) “type” : [expected-value-type-string],
         (optional) “maxRate” : [max-rate-ms-integer]
         (optional) “readOnly” : [boolean]

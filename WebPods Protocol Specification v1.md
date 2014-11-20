@@ -32,7 +32,7 @@ Parameters to the connection are encoded in http request parameters, and they pr
 
 Name       | Value        | Default | Description
 ---------- | ------------ | ------- | ---------------
-maxRate    | ms between events | 1000 ms | Default max rate to send updates to the client for each pv. Must be greater than 20 ms.
+maxRate    | ms between events | 1000 ms | Default max rate to send updates to the client for each pv. Must be >= 20 ms.
 
 ### Disconnect
 
@@ -78,7 +78,7 @@ A client can subscribe to a channel by sending the server a subscribe message fo
 
 After receipt of this message, the server will start sending a stream of "event" messages, with connection/value/error notifications with the same id. The client-side generated id is used to guarantee correct matching between the subscription request and the events that follow it. While the id must be unique, it need not be sequential (the intent is to simplify the client in multi-threaded application, not to encourage non sequential id creation). If the request uses the same id for a current subscription, an error message will be sent on the same id and the subscribe will have no effect (i.e. the previous channel is the one open). If the request uses the same id for a terminated subscription (i.e. unsubscribe was successfully called), no error is given and the channel is open normally (the intent is to avoid wasting server resources in id tracking, not to encourage the use of old ids).
 
-Type, maxRate and readOnly are optional. readOnly is true by default. type is “anything”, as given by the channel. Default maxRate is the one specified at connection. maxRate must be more than 20 ms.
+Type, maxRate and readOnly are optional. readOnly is true by default. type is “anything”, as given by the channel. Default maxRate is the one specified at connection. maxRate must be >= 20 ms.
 
 Multiple subscriptions to the same channel are allowed and they result in multiple independent streams.
 

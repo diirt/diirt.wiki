@@ -138,27 +138,37 @@ Events are sent from the server to inform the client of channel updates. The for
         “message” : “event”,
         “id” : [unique-id-integer],
         “type” : “connection”,
-        “connected” : true,
-        “writeConnected” : false
+        “connected” : [boolean],
+        “writeConnected” : [boolean]
     }
+
+
+
     {
         “message” : “event”,
         “id” : [unique-id-integer],
         “type” : ”value”,
         “value” : [json-value]
     }
+
+The payload of the value will typically be a serialized VType. See [[JSON vType serialization|JSON-serialization-for-vTypes-v1]].
+
     {
         “message” : “event”,
         “id” : [unique-id-integer],
         “type” : ”error”,
         “error” : [message-string]
     }
+
+The 'error' field contains a human readable string describing the error. For those errors that are not relatable to any channel, the 'id' will be set '-1'.
+
     {
         “message” : “event”,
         “id” : [unique-id-integer],
         “type” : ”writeCompleted”,
         “successful” : [boolean],
-        “error” : [possible-error-string]
+        “error” : [message-string]
     }
 
-(Future: combine the events into one message?)
+The 'error' field contains a human readable string describing the error, and will only be present if the operation was not successful.
+

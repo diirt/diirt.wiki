@@ -1,4 +1,9 @@
-WARNING: this is still a draft. The specification is not yet considered finished. It will be complete only when a fully tested end-to-end system has proved to work with reasonable performance. NYI stands for Not Yet Implemented.
+## Abstract
+
+The following describes the protocol used by WebPods to publish data gathered by diirt (pvmanager).
+
+## Status
+Working draft. The area that are Not Yet Implemented are marked as NYI.
 
 ## Introduction
 

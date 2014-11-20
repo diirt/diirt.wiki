@@ -32,7 +32,7 @@ Parameters to the connection are encoded in http request parameters, and they pr
 
 Name       | Value        | Default | Description
 ---------- | ------------ | ------- | ---------------
-updateRate (NYI) | number in ms | 1000 ms | Max rate to send updates to the client for each pv
+maxRate    | ms between events | 1000 ms | Default max rate to send updates to the client for each pv
 
 ### Disconnect
 

@@ -6,7 +6,8 @@ WebPods is a WebSocket server based on diirt/pvmanager: it allows web tools to r
 * A set of widgets: binds html to the JavaScript client library
 * A Java client library: this can be used by diirt/pvmanager to use WebPods as a gateway for wide area network (e.g. CS-Studio outside the control or campus network)
 
-## Relevant specification and documentation:
+## Relevant specification and documentation
 * [[WebPods protocol specification|WebPods-Protocol-Specification-v1]]
 * [[The JSON vType serialization specification|JSON-serialization-for-vTypes-v1]]
 * [[The JavaScript client library documentation|http://diirt.org/maven-site/pods-all/web-pods/jsdoc/index.html]]
+* [[WebPods installation and configuration|WebPods installation]]

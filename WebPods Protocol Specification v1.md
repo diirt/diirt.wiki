@@ -74,11 +74,11 @@ A client can subscribe to a channel by sending the server a subscribe message fo
 
     {
         “message” : “subscribe”,
-        “id” : [unique-id-integer],
-        “channel” : [channel-name],
-        (optional, NYI) “type” : [expected-value-type-string],
-        (optional) “maxRate” : [max-rate-ms-integer]
-        (optional) “readOnly” : [boolean]
+        “id” : <unique-id-integer>,
+        “channel” : <channel-name>,
+        (optional, NYI) “type” :<expected-value-type-string>,
+        (optional) “maxRate” : <max-rate-ms-integer>
+        (optional) “readOnly” : <boolean>
     }
 
 After receipt of this message, the server will start sending a stream of "event" messages, with connection/value/error notifications with the same id. The client-side generated id is used to guarantee correct matching between the subscription request and the events that follow it. While the id must be unique, it need not be sequential (the intent is to simplify the client in multi-threaded application, not to encourage non sequential id creation). If the request uses the same id for a current subscription, an error message will be sent on the same id and the subscribe will have no effect (i.e. the previous channel is the one open). If the request uses the same id for a terminated subscription (i.e. unsubscribe was successfully called), no error is given and the channel is open normally (the intent is to avoid wasting server resources in id tracking, not to encourage the use of old ids).
@@ -95,7 +95,7 @@ A client can, at any moment, unsubscribe from a channel by sending the server an
 
     {
         “message” : “unsubscribe”,
-        “id” : [unique-id-integer],
+        “id” : <unique-id-integer>,
     } 
 
 The id must match the one used during subscription. If the channel was already unsubscribed, or it was never subscribed in the first place, an error event is sent.
@@ -106,8 +106,8 @@ Write is a WS text message sent by the client to modify a value of a pv.
 
     {
         “message” : “write”,
-        “id” : [unique-id-integer],
-        “value” : [json-value]
+        “id” : <unique-id-integer>,
+        “value” : <json-value>
     }
 
 #### Pause
@@ -116,7 +116,7 @@ Write is a WS text message sent by the client to stop notification for a pv.
 
     {
         “message” : “pause”,
-        “id” : [unique-id-integer],
+        “id” : <unique-id-integer>,
     }
 
 #### Resume
@@ -125,7 +125,7 @@ Write is a WS text message sent by the client to resume notification for a pv.
 
     {
         “message” : “resume”,
-        “id” : [unique-id-integer],
+        “id” : <unique-id-integer>,
     }
 
 ### Server to client messages
@@ -136,38 +136,38 @@ Events are sent from the server to inform the client of channel updates. The for
 
     {
         “message” : “event”,
-        “id” : [unique-id-integer],
+        “id” : <unique-id-integer>,
         “type” : “connection”,
-        “connected” : [boolean],
-        “writeConnected” : [boolean]
+        “connected” : <boolean>,
+        “writeConnected” :<boolean>
     }
 
 
 
     {
         “message” : “event”,
-        “id” : [unique-id-integer],
+        “id” : <unique-id-integer>,
         “type” : ”value”,
-        “value” : [json-value]
+        “value” : <json-value>
     }
 
 The payload of the value will typically be a serialized VType. See [[JSON vType serialization|JSON-serialization-for-vTypes-v1]].
 
     {
         “message” : “event”,
-        “id” : [unique-id-integer],
+        “id” : <unique-id-integer>,
         “type” : ”error”,
-        “error” : [message-string]
+        “error” : <message-string>
     }
 
 The 'error' field contains a human readable string describing the error. For those errors that are not relatable to any channel, the 'id' will be set '-1'.
 
     {
         “message” : “event”,
-        “id” : [unique-id-integer],
+        “id” : <unique-id-integer>,
         “type” : ”writeCompleted”,
-        “successful” : [boolean],
-        “error” : [message-string]
+        “successful” : <boolean>,
+        “error” : <message-string>
     }
 
 The 'error' field contains a human readable string describing the error, and will only be present if the operation was not successful.

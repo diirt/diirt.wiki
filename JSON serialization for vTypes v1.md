@@ -210,11 +210,10 @@ Descriptions:
                     
 
     unixSec:
-        Unix seconds portion of the timestamp. 64-bit signed.
+        Signed integer indicating the number of seconds in the Unix epoc (seconds from 1/1/1970).
         
     nanoSec:
-        Nano seconds portion of the timestamp. 32-bit signed with a valid
-        range of 0-999,999,999.
+        Unsigned integer in the range 0-999,999,999 indicating the nano seconds from the unixSec.
 
     userTag:
         A user defined tag, that can be used to store extra time information, 

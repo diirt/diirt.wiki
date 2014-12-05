@@ -1,7 +1,7 @@
 # diirt: Data Integration In Real-Time
 ## Overview
 The overall project aims to provide a platform to gather data from multiple sources (control system, web, databases, ...) in real-time, aggregate them, and serve them either through UI or programmatic access. The overall platform is divided into the following main components:
-* util - basic Java utilities; stop gaps solutions until better standards arise (e.g. Timestamps before javax.time, privitive collections, ...)
+* util - basic Java utilities; stop gaps solutions until better standards arise (e.g. Timestamps before javax.time, primitive collections, ...)
 * vtype - set of types that typically contain enough metadata to be used/displayed; normalizes all the data coming from different sources
 * datasources (pvmanager) - provides access to publish/subscribe data: connect to a channel and receive updates; handle all issues of real-time data handling, including multi-threading, queuing/caching, background computation, rate throttling, ...
 * services (pvmanager) - provides access to command/response services: prepare a request and wait for a reply;

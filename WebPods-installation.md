@@ -6,3 +6,7 @@ WebPods is not released yet, but you can install a SNAPSHOT version to try it ou
 * Drop the WebPods war in the auto-deploy directory
 
 You should be able to run the examples. By running the examples, WebPods will deploy the default configuration files in $HOME/.diirt. You can then edit them to configure the server.
+
+# Configuration
+
+The mapping file located in $DIIRT_HOME/pods/web/mappings.xml contains the logic to map incoming channel names to local channels and formulas. A [default file](https://github.com/diirt/diirt/blob/master/pods/web-pods/src/main/resources/org/diirt/pods/web/mappings.default.xml) is automatically written the first time that the server is run. The default file also contains instructions and examples on how to setup the mapping.

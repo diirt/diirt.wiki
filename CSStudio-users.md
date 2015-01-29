@@ -1,2 +1,2 @@
 Users or Control System Studio may be interested in the following:
-* [[Configuring DIIRT|Diirt Configuration]] - Instructions on how to configure data sources, services and other diirt components.
+* [[Configuring diirt|Diirt Configuration]] - Instructions on how to configure data sources, services and other diirt components.

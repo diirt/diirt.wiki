@@ -1,8 +1,4 @@
-# diirt: Data Integration In Real-Time
-## Overview
-The overall project aims to provide a platform to gather data from multiple sources (control system, web, databases, ...) in real-time, aggregate them, and serve them either through UI or programmatic access.
-
-## Sub-projects and repository layout
+# Component overview
 The overall platform is divided into multiple sub-projects and components. Here we go through them based on the repository layout.
 
 * **graphene** - a rendering engine suitable for real-time scientific data plotting
@@ -19,13 +15,3 @@ The overall platform is divided into multiple sub-projects and components. Here 
 * **support/cf** - connection to ChannelFinder
 * **util** - basic Java utilities; stop gaps solutions until better standards arise (e.g. Timestamps before javax.time, primitive collections, ...)
 * **vtype** - set of types that typically contain enough metadata to be used/displayed; normalizes all the data coming from different sources
-
-## Status of the user documentation
-Currently the user documentation is scattered as we are re-organizing all the different projects into one. Most of the documentation is on the maven generated sites:
-
-* http://util.diirt.org/
-* http://pvmanager.diirt.org/
-* http://graphene.diirt.org/
-* http://diirt.org/maven-site/apidocs/
-
-The reference API (Javadocs) are fairly reasonable. Couple of tutorials exist for pvmanager only. No real overview documents (slides for past talks and presentation cover that a bit).

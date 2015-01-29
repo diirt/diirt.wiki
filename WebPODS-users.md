@@ -1,1 +1,1 @@
-* [[WebPODS|WebPODS specifications]]
+* [[WebPODS specifications|WebPODS]]

@@ -1,2 +1,3 @@
+* [[Configuring diirt|Diirt Configuration]] - Instructions on how to configure data sources, services and other diirt components.
 * [[Javadocs|http://diirt.org/maven-site/apidocs/]] - Reference documentation for all the libraries in the diirt framework.
 * [[Examples|http://diirt.org/maven-site/pvmanager-all/datasource-sample/xref/index.html]] - Source code of the examples. The samples module contains several well commented examples for basic to medium uses.

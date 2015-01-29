@@ -1,7 +1,7 @@
 * [[Home]]
   * [[CSStudio users]]
   * [[WebPODS users]]
-  * [[DIIRT users]]
-  * [[DIIRT developers]]
+  * [[Diirt Users]]
+  * [[Diirt Developers]]
 * diirt components
   * [[WebPods]]

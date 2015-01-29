@@ -1,5 +1,5 @@
 * [[Home]]
-  * [[CS-Studio users|CS-Studio]]
+  * [[CSStudio users|CS-Studio]]
 * [[Developer info]]
 * diirt components
   * [[WebPods]]

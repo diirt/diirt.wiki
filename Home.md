@@ -4,8 +4,7 @@ The overall project aims to provide a platform to gather data from multiple sour
 
 ## Documentation
 The documentation is organized based the type of use:
-* **Using a tool based on diirt** - [[users of CS-Studio|CSStudio users]] or [[users of WebPods
-|WebPODS users]]
+* **Using a tool based on diirt** - [[users of CS-Studio|CSStudio users]] or [[users of WebPods|WebPODS users]]
 * **Using the DIIRT framework** - [[writing Java clients to access real time data|DIIRT users]]
 * **Writing extensions** - such as [[creating custom data sources|Custom data source]], [[custom services|Custom services]] or [[custom formula functions|Custom formula functions]]
 * **Contributing to the diirt framework** - [[fixing bugs, contributing extensions, contributing to the core|DIIRT developers]]

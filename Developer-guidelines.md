@@ -1,7 +1,7 @@
 # Information for committers
 
 ## Development and release cycle
-All repositories are on github. There is plan to migrate into a single github repository, with 3 main subdirectories.
+All development for 3.x is in the [main repository|https://github.com/diirt/diirt]. The other repositories are for 2.x, and will be retired once development stop.
 
 We'll try to have a release every one or two months, so please keep the trunk in a releasable state (e.g. no broken build and unit tests should pass). Releases are planned through the github issue tracker. On the [main website](http://diirt.org/), we have a dashboard with the issues scheduled for the next release.
 

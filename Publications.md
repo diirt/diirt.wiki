@@ -1,5 +1,6 @@
 # Publications
 This contains the full set of public presentations relevant to diirt.
+All publications are available [here](https://googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/).
 
 ## EPICS
 * [2010 06] (https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201006/)

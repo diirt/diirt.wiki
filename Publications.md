@@ -4,7 +4,7 @@ All publications are available [here](https://googledrive.com/host/0B0WTrWXQk3xo
 
 ## EPICS
 * [2010 06] (https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201006/)
-    * 2010 06 03 - CSS developments at BNL
+    * 2010 06 03 - [CSS developments at BNL](https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201006/20100603%20-%20CSS%20developments%20at%20BNL.pptx)
     * 2010 06 02 - Extra
 * [2010 10]
 (https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201010/)
@@ -18,14 +18,14 @@ All publications are available [here](https://googledrive.com/host/0B0WTrWXQk3xo
     * 2011 10 12 - Data Types
     * 2011 10 12 - PVManager
     * PVManagerPaper
-* [2012 04]
-(https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201204/)
+* [2012 04 EPICS Collaboration Meeting]
+(https://portal.slac.stanford.edu/sites/conf_public/epics_2012_04/Pages/program.aspx)
     * 2012 03 29 - CSSChannelFinderApplications
     * 2012 04 25 - AccelUtils
     * 2012 04 25 - BNLCoreTechnologies
     * 2012 04 25 - CSSChannelFinderApplications
     * 2012 04 25 - CSSFuture
-    * 2012 04 25 - ToolsStrategy
+    * [Tools Strategy for BNL and MSU](https://drive.google.com/open?id=0B0WTrWXQk3xoYnIwVUtSTjRDYUU&authuser=0), _G. Carcassi_, _E. Berryman_, EPICS Collaboration Meeting, SLAC, CA, April 2012
     * GraphenePerformanceData
 * [2013 04]
 (https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201304/)

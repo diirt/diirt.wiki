@@ -4,7 +4,7 @@ All publications are available [here](https://googledrive.com/host/0B0WTrWXQk3xo
 
 ## EPICS
 * [2010 06] (https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201006/)
-    * 2010 06 03 - [CSS developments at BNL](https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201006/20100603%20-%20CSS%20developments%20at%20BNL.pptx)
+    * 2010 06 03 - [CSS developments at BNL](https://docs.google.com/file/d/0B0WTrWXQk3xoQkVDeVpybmdxcGc/edit)
     * 2010 06 02 - Extra
 * [2010 10]
 (https://318b25297023c298e070c99d4c107e03e3387184.googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/EPICS201010/)

@@ -11,7 +11,7 @@ Here are the publications listed in reverse-chronological order:
     * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNmJaS3V2MVIyZW8/edit), _G. Carcassi_, EPICS Collaboration Meeting, ?, ?, ?
     * [Abstract](https://docs.google.com/file/d/0B0WTrWXQk3xobXdfcjBPYUZLT3c/edit), _G. Carcassi_, EPICS COllaboration Meeting, ?, ?, ?
 * [2014 October - HEPIX Collaboration Meeting]
-(http://www.aps.anl.gov/epics/meetings/2014-10/)
+(http://indico.cern.ch/event/320819/)
     * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNVJDeEhNNmFlRWM), _G. Carcassi_, HEPIX Collaboration Meeting, ?, ?, ?
 * [2014 July - EPICS Collaboration Meeting]
 (http://aps.anl.gov/epics/tech-talk/2014/index.php?July)

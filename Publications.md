@@ -1,3 +1,8 @@
+Finish up publication (locations, link from user/developer page)
+Think about architecture page and component overview page
+Link publications and architecture
+
+
 # Publications
 This contains the full set of public presentations relevant to diirt.
 All publications are available [here](https://googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/) or [here](https://drive.google.com/open?id=0B0WTrWXQk3xoaksyS2dTMkhCNE0&authuser=0).
@@ -8,14 +13,12 @@ Here are the publications listed in reverse-chronological order:
     * [DIIRT distribution services](https://docs.google.com/file/d/0B0WTrWXQk3xoUjh6WDhMcUVFNm8/edit), _G. Carcassi_, EPICS Collaboration Meeting, ?, ?, January 2015
 * [2014 October - EPICS Collaboration Meeting]
 (http://irfu.cea.fr/Meetings/epics/index.php)
-    * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNmJaS3V2MVIyZW8/edit), _G. Carcassi_, EPICS Collaboration Meeting, ?, ?, ?
-    * [Abstract](https://docs.google.com/file/d/0B0WTrWXQk3xobXdfcjBPYUZLT3c/edit), _G. Carcassi_, EPICS COllaboration Meeting, ?, ?, ?
+    * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNmJaS3V2MVIyZW8/edit), _G. Carcassi_, EPICS Collaboration Meeting, CEA Saclay, France, 2015
 * [2014 October - HEPIX Collaboration Meeting]
 (http://indico.cern.ch/event/320819/)
     * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNVJDeEhNNmFlRWM), _G. Carcassi_, HEPIX Collaboration Meeting, ?, ?, ?
-* [2014 July - EPICS Collaboration Meeting]
-(http://aps.anl.gov/epics/tech-talk/2014/index.php?July)
-    * [The Diirt In CSStudio](https://docs.google.com/file/d/0B0WTrWXQk3xoLVBVRVV0Z2R6MVk), _G. Carcassi_, EPICS Collaboration Meeting, ?, ?, ?
+* 2014 July - EPICS Developer Workshop
+    * [The Diirt In CSStudio](https://docs.google.com/file/d/0B0WTrWXQk3xoLVBVRVV0Z2R6MVk), _G. Carcassi_, EPICS Collaboration Meeting, BNL, NY, USA, 2014
 * [2014 March - EPICS Collaboration Meeting]
 (http://aps.anl.gov/epics/tech-talk/2014/index.php?March)
     * [CSStudio Items Report](https://docs.google.com/file/d/0B0WTrWXQk3xoWS12Y0xVM3ZyX28), _G. Carcassi_, EPICS Collaboration Meeting, ?, ?, ?
@@ -32,7 +35,7 @@ Here are the publications listed in reverse-chronological order:
 (http://indico.cern.ch/event/247864/?ovw=True)
     * [Control System Tools](https://docs.google.com/file/d/0B0WTrWXQk3xoTkZ4d3NkcjB1aU0), _G. Carcassi_, HEPIX Collaboration Meeting, ?, ?, ?
 * [2013 April - EPICS Collaboration Meeting]
-(http://www.aps.anl.gov/epics/meetings/2013-05/)
+(http://www.epics2013.org/)
     * [PVManager Tutorial](https://docs.google.com/file/d/0B0WTrWXQk3xoSW1tME1NUTFidXc), _G. Carcassi_, EPICS Collaboration Meeting, ?, ?, ?
     * [PVManager Graphene](https://docs.google.com/file/d/0B0WTrWXQk3xoc0Z5MGpOS3pEUlk), _G. Carcassi_, EPICS Collaboration Meeting, ?, ?, ?
     * [css-deployment-nsls2](https://docs.google.com/file/d/0B0WTrWXQk3xoVmpma3NyWVU1WlU), _G. Carcassi_, _M. Davidsaver_, EPICS Collaboration Meeting, ?, ?, ?
@@ -66,5 +69,3 @@ Here are the publications listed in reverse-chronological order:
 * [2009 - ICALEPCS Collaboration Meeting]
 (http://www.aps.anl.gov/epics/meetings/2009-10/)
     * [A REST Service For IRMIS3](https://docs.google.com/file/d/0B0WTrWXQk3xoSS1qNEZPbFFsaEU/edit), _G. Carcassi_, ICALEPCS Collaboration Meeting, ?, NY,  ?
-
-

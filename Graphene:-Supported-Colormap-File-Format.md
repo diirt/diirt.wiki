@@ -32,41 +32,41 @@ The second file type supported is a `.xml` file, which contains information abou
     </colormap> 
 If a relative scale is used, then the _value_ field in <position> _value_ </position> can only contains decimal values ranging from 0.0 to 1.0. If an absolute scale is chosen, then the value can be any number. However, the position value can only be in increasing order. Below is a valid `.xml` colormap file that uses relative scale: 
 
-<colormap positionType="relative">
-	<color>
-		<position>0.0</position>
-		<R>95</R>
-		<G>0</G>
-		<B>0</B>
-	</color>
+    <colormap positionType="relative">
+	    <color>
+		   <position>0.0</position>
+	           <R>95</R>
+		   <G>0</G>
+		   <B>0</B>
+	    </color>
 
-	<color>
-		<position>0.25</position>
-		<R>195</R>
-		<G>9</G>
-		<B>9</B>
-	</color>
+	    <color>
+		   <position>0.25</position>
+		   <R>195</R>
+		   <G>9</G>
+		   <B>9</B>
+	    </color>
 
-	<color>
-		<position>0.5</position>
-		<R>201</R>
-		<G>201</G>
-		<B>242</B>
-	</color>
+	    <color>
+		   <position>0.5</position>
+		   <R>201</R>
+		   <G>201</G>
+		   <B>242</B>
+	   </color>
 
-	<color>
-		<position>0.75</position>
-		<R>13</R>
-		<G>13</G>
-		<B>198</B>
-	</color>
+	    <color>
+	   	   <position>0.75</position>
+		   <R>13</R>
+		   <G>13</G>
+		   <B>198</B>
+	    </color>
 
-	<color>
-		<position>1.0</position>
-		<R>0</R>
-		<G>0</G>
-		<B>95</B>
-	</color>
-</colormap>
+	    <color>
+		   <position>1.0</position>
+		   <R>0</R>
+		   <G>0</G>
+		   <B>95</B>
+	    </color>
+    </colormap>
 
 

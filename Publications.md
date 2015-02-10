@@ -13,10 +13,10 @@ Here are the publications listed in reverse-chronological order:
 * [October 2014 - EPICS Collaboration Meeting at CEA Saclay]
 (http://irfu.cea.fr/Meetings/epics/index.php)
     * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNmJaS3V2MVIyZW8/edit), _G. Carcassi_, EPICS Collaboration Meeting, CEA Saclay, France, 2015
-* [2014 October - HEPIX Collaboration Meeting]
+* [October 2014 - HEPIX Collaboration Meeting]
 (http://indico.cern.ch/event/320819/)
-    * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNVJDeEhNNmFlRWM), _G. Carcassi_, HEPIX Collaboration Meeting, ?, ?, ?
-* 2014 July - EPICS Developer Workshop
+    * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNVJDeEhNNmFlRWM), _G. Carcassi_, HEPIX Collaboration Meeting, University of Nebraska, USA, 2014
+* July 2014 - EPICS Developer Workshop at BNL
     * [The Diirt In CSStudio](https://docs.google.com/file/d/0B0WTrWXQk3xoLVBVRVV0Z2R6MVk), _G. Carcassi_, EPICS Collaboration Meeting, BNL, NY, USA, 2014
 * [2014 March - EPICS Collaboration Meeting]
 (http://aps.anl.gov/epics/tech-talk/2014/index.php?March)

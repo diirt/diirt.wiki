@@ -8,9 +8,8 @@ This contains the full set of public presentations relevant to diirt.
 All publications are available [here](https://googledrive.com/host/0B0WTrWXQk3xoaksyS2dTMkhCNE0/) or [here](https://drive.google.com/open?id=0B0WTrWXQk3xoaksyS2dTMkhCNE0&authuser=0).
 Here are the publications listed in reverse-chronological order:
 
-* [2015 January - EPICS Collaboration Meeting]
-(http://aps.anl.gov/epics/tech-talk/2015/index.php?January)
-    * [DIIRT distribution services](https://docs.google.com/file/d/0B0WTrWXQk3xoUjh6WDhMcUVFNm8/edit), _G. Carcassi_, EPICS Collaboration Meeting, ?, ?, January 2015
+* January 2015 - EPICS Developer Workshop at SNS 
+    * [DIIRT distribution services](https://docs.google.com/file/d/0B0WTrWXQk3xoUjh6WDhMcUVFNm8/edit), _G. Carcassi_, EPICS Collaboration Meeting, ORNL, TN, USA, 2015
 * [2014 October - EPICS Collaboration Meeting]
 (http://irfu.cea.fr/Meetings/epics/index.php)
     * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNmJaS3V2MVIyZW8/edit), _G. Carcassi_, EPICS Collaboration Meeting, CEA Saclay, France, 2015

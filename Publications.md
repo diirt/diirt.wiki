@@ -10,7 +10,7 @@ Here are the publications listed in reverse-chronological order:
 
 * January 2015 - EPICS Developer Workshop at SNS 
     * [DIIRT distribution services](https://docs.google.com/file/d/0B0WTrWXQk3xoUjh6WDhMcUVFNm8/edit), _G. Carcassi_, EPICS Collaboration Meeting, ORNL, TN, USA, 2015
-* [2014 October - EPICS Collaboration Meeting]
+* [October 2014 - EPICS Collaboration Meeting at CEA Saclay]
 (http://irfu.cea.fr/Meetings/epics/index.php)
     * [Diirt Presentation](https://docs.google.com/file/d/0B0WTrWXQk3xoNmJaS3V2MVIyZW8/edit), _G. Carcassi_, EPICS Collaboration Meeting, CEA Saclay, France, 2015
 * [2014 October - HEPIX Collaboration Meeting]

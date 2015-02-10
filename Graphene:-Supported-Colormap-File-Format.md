@@ -8,11 +8,13 @@ The first file type is a `.cmap` file, which contains a list of comma separated 
 ![matlab colormap](http://matlab.izmiran.ru/help/techdoc/ref/colormap.gif)
 
 The matlab code for generating and exporting the colormap file is as followed: 
+
         colormap(_colormap name_);
         cmap=round(colormap*255);
         dlmwrite('_filename_.cmap',cmap); 
 
 For example, to export the summer colormap: 
+
         colormap(summer);
         cmap=round(colormap*255);
         dlmwrite('summer.cmap',cmap); 

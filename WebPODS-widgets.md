@@ -1,4 +1,4 @@
-WebPODS comes with a small set of widgets.
+WebPODS comes with a small set of widgets. For a quick introduction, look at the examples bundled with your WebPODS installation.
 
 ### Widget classes
 

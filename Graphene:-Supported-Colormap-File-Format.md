@@ -71,4 +71,3 @@ If a relative scale is used, then the _value_ field in <position> _value_ </posi
 	    </color>
     </colormap>
 
-

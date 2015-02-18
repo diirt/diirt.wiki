@@ -749,12 +749,12 @@ Descriptions:
     columnTypes:
         A string array with the type of each column. MUST be the same
         size of columnNames. The type MUST be one of the following: String,
-        double, float, long, integer, short, byte.
+        double, float, long, int, short, byte.
 
     columnValues:
         An array where each element is an array with the data of each column.
         The data MUST match the type. The data for a String column MUST
-        contain only JSON strings. The data of a double/float/long/integer/short/byte
+        contain only JSON strings. The data of a double/float/long/int/short/byte
         column must contain only JSON numbers within the range and precision.
                     
 

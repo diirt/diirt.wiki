@@ -4,4 +4,4 @@
   * [[Diirt Users]]
   * [[Diirt Developers]]
 * diirt components
-  * [[WebPods]]
+  * [[WebPODS]]

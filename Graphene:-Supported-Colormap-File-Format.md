@@ -36,13 +36,13 @@ Another file type supported allows more customization is a `.xml` file, which co
     </colormap> 
 If a relative scale is used, then the _value_ field in <position> _value_ </position> can only contains decimal values ranging from 0.0 to 1.0. If an absolute scale is chosen, then the value can be any number. However, the position value can only be in increasing order. Below is a valid `.xml` colormap file that uses relative scale: 
 
-  <colormap position="relative" colorNaN="#000000">
-      <color position="0.0" value="orange">
-      <color position="0.1" value="rgb(255,102,136)">
-      <color position="0.3" value="rgb(100%,50%,50%)">
-      <color position="0.2" value="#f68">
-      <color position="0.3" value="hsl(240,100%,100%">             
-  </colormap>
+    <colormap position="relative" colorNaN="#000000">
+        <color position="0.0" value="orange">
+        <color position="0.1" value="rgb(255,102,136)">
+        <color position="0.3" value="rgb(100%,50%,50%)">
+        <color position="0.2" value="#f68">
+        <color position="0.3" value="hsl(240,100%,100%">             
+    </colormap>
 
 There are many ways to represent a color in the .xml file format. To summarize it supports the following formats:
 

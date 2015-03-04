@@ -6,7 +6,7 @@ Additionally, Graphene supports imported colormap files.There are two types of c
 ## .cmap
 The first file type is a `.cmap` file, which contains a list of comma separated RGB values. One can generate this file through Matlab. Picture below shows a list of supported colormap.  
 ![matlab colormap](http://matlab.izmiran.ru/help/techdoc/ref/colormap.gif)
-
+ 
 The matlab code for generating and exporting the colormap file is as followed: 
 
         colormap(_colormap name_);
@@ -20,9 +20,11 @@ For example, to export the summer colormap:
         dlmwrite('summer.cmap',cmap); 
 
 Also, matlab allows one to customize the colormap before exporting them through the matlab `colormapeditor`. A more detailed instructions can be found here: http://www.mathworks.com/help/matlab/ref/colormapeditor.html. 
+*Note that the nanColor used in this .cmap file format is defaulted to be Black. To have greater customization or 
+precision, the .xml format is recommended, which is explained in more details below. 
 
 ## .xml
-The second file type supported is a `.xml` file, which contains information about the colormap such as whether it is using absolute or relative scale, and a list of positions and their corresponding RGB value. 
+Another file type supported allows more customization is a `.xml` file, which contains information about the colormap such as whether it is using absolute or relative scale, and a list of positions and their corresponding RGB value. 
 
     <colormap positionType="_relative/absolute_"> 
         <color>
@@ -35,36 +37,18 @@ The second file type supported is a `.xml` file, which contains information abou
 If a relative scale is used, then the _value_ field in <position> _value_ </position> can only contains decimal values ranging from 0.0 to 1.0. If an absolute scale is chosen, then the value can be any number. However, the position value can only be in increasing order. Below is a valid `.xml` colormap file that uses relative scale: 
 
     <colormap position="relative" colorNaN="#000000">
-	    <color position="0.0" value="#450000">
-	    <color position="0.1" value="rgb(94,0,0)">
-	    <color position="0.2" value="#400">
-
-	    <color>
-		   <position>0.25</position>
-		   <R>195</R>
-		   <G>9</G>
-		   <B>9</B>
-	    </color>
-
-	    <color>
-		   <position>0.5</position>
-		   <R>201</R>
-		   <G>201</G>
-		   <B>242</B>
-	   </color>
-
-	    <color>
-	   	   <position>0.75</position>
-		   <R>13</R>
-		   <G>13</G>
-		   <B>198</B>
-	    </color>
-
-	    <color>
-		   <position>1.0</position>
-		   <R>0</R>
-		   <G>0</G>
-		   <B>95</B>
-	    </color>
+	    <color position="0.0" value="orange">
+	    <color position="0.1" value="rgb(255,102,136)">
+            <color position="0.3" value="rgb(100%,50%,50%)">
+	    <color position="0.2" value="#f68">
+            <color position="0.3" value="hsl(240,100%,100%">             
     </colormap>
-
+There are many ways to represent a color in the .xml file format. To summarize it supports the following formats:
+        1. Any standard HTML color name (which can be found at http://www.w3schools.com/html/html_colornames.asp)
+            example:blue,orange,aliceblue,aqua,etc
+        2. An HTML long or short format hex string with an optional hex alpha channel.Hexadecimal values may be    preceded by either "0x" or "#" and can either be 2 digits in the range 00 to 0xFF or a single digit in the range 0 to F.
+            example:0xff668840,#f68
+        3. An rgb(r,g,b) or rgba(r,g,b,a) format string. Each of the r, g, or b values can be an integer from 0 to 255 or a floating point percentage value from 0.0 to 100.0 followed by the percent (%) character. The alpha component, if present, is a floating point value from 0.0 to 1.0. 
+           example: rgb(255,102,136), rgb(100%,50%,50%)
+        4.An hsl(h,s,l) or hsla(h,s,l,a) format string. The h value is a floating point number from 0.0 to 360.0 representing the hue angle on a color wheel in degrees with 0.0 or 360.0 representing red, 120.0 representing green, and 240.0 representing blue. The s value is the saturation of the desired color represented as a floating point percentage from gray (0.0) to the fully saturated color (100.0) and the l value is the desired lightness or brightness of the desired color represented as a floating point percentage from black (0.0) to the full brightness of the color (100.0). The alpha component, if present, is a floating point value from 0.0 to 1.0. Spaces are allowed before or after the numbers and between the percentage number and its percent sign (%).
+          example: hsl(240,100%,100%), hsla(120,0%,0%,0.25)

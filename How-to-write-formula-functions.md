@@ -6,7 +6,7 @@ Each package (e.g. array, math, vnumber, ...) provides a set of function. Each f
 
 When implementing a function, one needs to choose the right class to implement. Refer to their respective javadocs for more details.
 
-* **[[FormulaFunction|http://diirt.org/maven-site/apidocs/org/diirt/datasource/formula/FormulaFunction.html]]** - This is the base interface for all formula functions. This should be used for all pure functions (i.e. stateless).
+* **[[FormulaFunction|http://diirt.org/maven-site/apidocs/org/diirt/datasource/formula/FormulaFunction.html]]** - This is the base interface for all formula functions. This should be used for all pure functions (i.e. stateless). For examples, see [[EnumFromVNumberFunction|https://github.com/diirt/diirt/blob/master/pvmanager/datasource-formula/src/main/java/org/diirt/datasource/formula/venum/EnumFromVNumberFunction.java]], [[ConcatStringsFunction|https://github.com/diirt/diirt/blob/master/pvmanager/datasource-formula/src/main/java/org/diirt/datasource/formula/vstring/ConcatStringsFunction.java]] (uses var args), [[ConditionalOperatorFormulaFunction|https://github.com/diirt/diirt/blob/master/pvmanager/datasource-formula/src/main/java/org/diirt/datasource/formula/vnumber/ConditionalOperatorFormulaFunction.java]].
 
 * **[[AbstractXxxToXxxFormulaFunction|http://diirt.org/maven-site/apidocs/org/diirt/datasource/formula/package-summary.html]]** - These classes can be extended for pure functions (stateless) that match the argument types and return types. They take care of details such as null values, alarms and timestamp.
 

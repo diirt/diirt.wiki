@@ -35,7 +35,8 @@ Expressions can contain numeric and string constants. Their definition matches J
 
 Expressions can be combined with operators and functions.
 
-    =1000 * 'mychannel' + 300   : the value from a channel called "mychannel" multiplied by 1,000 and summed to 300
+    =1000 * 'mychannel' + 300   : the value from a channel called "mychannel"
+                                  multiplied by 1,000 and summed to 300
     =log('mypchannel')          : the logarithm of the channel called "mychannel"
     =arrayOf(1,2,3,4,5)         : an array containing the first 5 integers
 

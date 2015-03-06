@@ -1,4 +1,5 @@
 * [[Configuring diirt|Diirt Configuration]] - Instructions on how to configure data sources, services and other diirt components.
+* [[Formula language]] - Describes the syntax of the language that allows real-time data manipulation
 * [[How to write formula functions]] - How to add functions to the formula language.
 * [[Extensions]] - How to include/exclude support for different sources of data. How to make your source of data found by the framework.
 * [[Javadocs|http://diirt.org/maven-site/apidocs/]] - Reference documentation for all the libraries in the diirt framework.

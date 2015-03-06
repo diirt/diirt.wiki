@@ -15,7 +15,7 @@ Channels can also be escaped in single quotes:
     'mychannel+123'   : the channel called "mychannel+123"
     '123'             : the channel called "123"
 
-## Formulas
+## Expressions
 Any string of text that starts with = must be followed by and expression.
 
 Channels in expressions must be single quoted:

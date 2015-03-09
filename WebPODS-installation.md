@@ -1,8 +1,8 @@
 # Installation
-WebPODS is not released yet, but you can install a SNAPSHOT version to try it out. More detailed installation instructions will be available after release.
+WebPODS is a standard web application, packaged in a standard .war file. WebPODS was developed and tested against Glassfish, but it should be compatible with any JEE 7 container.
 
 * Install Glassfish 4.1 (https://glassfish.java.net/) or any other Java application server that has WebSocket support. Note that Glassfish 4.0 has bugs in the WebSocket support that may cause error handling to not behave correctly.
-* Download the latest (i.e. bottom of the page) WebPods war SNAPSHOT from: https://oss.sonatype.org/content/repositories/snapshots/org/diirt/web-pods/3.0.0-SNAPSHOT/
+* Download the WebPODS, by following the links on the main diirt page [[http://diirt.org]]
 * Drop the WebPods war in the auto-deploy directory
 
 You should be able to run the examples. By running the examples, WebPODS will deploy the default configuration files in $HOME/.diirt. You can then edit them to configure the server.

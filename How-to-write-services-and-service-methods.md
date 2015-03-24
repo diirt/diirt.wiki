@@ -1,6 +1,6 @@
 The simplest way to learn how to write a formula function is to look at the implementation of the ones already provided in the [sample package](https://github.com/diirt/diirt/tree/master/pvmanager/datasource-sample/src/main/java/org/diirt/datasource/sample/services/math) and JDBC/Exec service examples (see below).
 
-Each package (e.g. JDBC, Exec, Math, ...) provides a service with an associated set of service methods. Each service method can be *implemented* and *called* synchronously, asynchronously, or both. A key advantage of services is that both services and service methods are immutable, guaranteeing thread-safety. 
+Each package (e.g. JDBC, Exec, Math, ...) provides a service with an associated set of service methods. Each service method can be *implemented* and *executed* synchronously, asynchronously, or both. A key advantage of services is that both services and service methods are immutable, guaranteeing thread-safety. 
 
 Services should be given a ServiceProvider, so that all services may be found in the ServiceRegistry.
 

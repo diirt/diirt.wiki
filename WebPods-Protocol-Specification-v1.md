@@ -1,6 +1,6 @@
 ## Abstract
 
-The following describes the protocol used by WebPods to publish data gathered by diirt (pvmanager).
+The following describes the protocol used by WebPods to publish data gathered by diirt.
 
 ## Status
 Final. A few things were added to the protocol, but they are not included in the implementation. These are marked as Not Yet Implemented (NYI), and will be added in future versions.

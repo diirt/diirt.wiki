@@ -3,6 +3,7 @@
 * [[Formula language]] - Describes the syntax of the language that allows real-time data manipulation
 * [[How to write formula functions]] - How to add functions to the formula language.
 * [[How to write services and service methods]] - How to create client specific service methods.
+* [[Graphene colormap|Graphene: Colormap Configuration]] - How to customize graphene colormaps.
 * [[Extensions]] - How to include/exclude support for different sources of data. How to make your source of data found by the framework.
 
 ### Documentation

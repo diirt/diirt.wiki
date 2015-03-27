@@ -1,13 +1,18 @@
-# Built-in Colormaps 
-When constructing an intensity graph, Graphene supports a default sets of colormap--"JET", "GRAY","BONE","HOT" and "HSV." Theses are the more commonly seen colormaps and can be used when a customized colormap is not needed. Note that when a colormap is not specified. The default colormap is "JET".
+Colormaps are used to convert numeric value to a color within a graph. Graphene allows to customize the colormaps available throught the DIIRT_HOME/graphene/colormaps directory. Each file in that directory is read, loaded as a color map and made it available to the framework.
+
+# Default Colormaps 
+If the directory is not present, one is created and pre-populated with a few widely used default color maps (e.g. "JET", "GRAY", "HOT", "HSV", ..). "JET" is the default used in all graphs.
 
 # Customized Colormaps 
-Additionally, Graphene supports imported colormap files.There are two types of colormap files that Graphene recognizes. 
+The default files can also serve as examples. Additional colormaps can be created just by copying one of the default files and modifying the content.
+
+Graphene supports two colormap file formats. 
+
 ## .cmap
-The first file type is a `.cmap` file, which contains a list of comma separated RGB values. One can generate this file through Matlab. Picture below shows a list of supported colormap.  
+The first file type is a `.cmap` file, which contains a list of comma separated RGB values. One can generate this file through Matlab. The following picture shows a list of supported colormaps by Matlab.
 ![matlab colormap](http://matlab.izmiran.ru/help/techdoc/ref/colormap.gif)
  
-The matlab code for generating and exporting the colormap file is as followed: 
+The matlab code for generating and exporting the colormap file is as follows:
 
         colormap(_colormap name_);
         cmap=round(colormap*255);
@@ -21,7 +26,7 @@ For example, to export the summer colormap:
 
 Also, matlab allows one to customize the colormap before exporting them through the matlab `colormapeditor`. A more detailed instructions can be found here: http://www.mathworks.com/help/matlab/ref/colormapeditor.html. 
 *Note that the nanColor used in this .cmap file format is defaulted to be Black. To have greater customization or 
-precision, the .xml format is recommended, which is explained in more details below. 
+precision, the .xml format is recommended. 
 
 ## .xml
 Another file type supported allows more customization is a `.xml` file, which contains information about the colormap such as whether it is using absolute or relative scale, and a list of positions and their color value, way in which it will be specified will be discussed more below. If a relative scale is used, then the _value_ field in <position> _value_ </position> can only contains decimal values ranging from 0.0 to 1.0. If an absolute scale is chosen, then the value can be any number. However, the position value can only be in increasing order. Below is a valid `.xml` colormap file that uses relative scale: 

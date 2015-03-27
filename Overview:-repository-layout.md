@@ -1,4 +1,3 @@
-# Component overview
 The overall platform is divided into multiple sub-projects and components. Here we go through them based on the repository layout.
 
 * **graphene** - a rendering engine suitable for real-time scientific data plotting

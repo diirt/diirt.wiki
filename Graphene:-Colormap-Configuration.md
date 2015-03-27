@@ -24,19 +24,22 @@ For example, to export the summer colormap:
         cmap=round(colormap*255);
         dlmwrite('summer.cmap',cmap); 
 
-Also, matlab allows one to customize the colormap before exporting them through the matlab `colormapeditor`. A more detailed instructions can be found here: http://www.mathworks.com/help/matlab/ref/colormapeditor.html. 
-*Note that the nanColor used in this .cmap file format is defaulted to be Black. To have greater customization or 
-precision, the .xml format is recommended. 
+Also, matlab allows one to customize the colormap before exporting them through the matlab `colormapeditor`. A more detailed instructions can be found here: http://www.mathworks.com/help/matlab/ref/colormapeditor.html.
+
+While this format provides compatibility with other tools, it does not provide all options. The color used for NaN values cannot be specified and fixed to black. The value associated to a color is always relative to the range specified in the graph. To have greater customization or precision, the .xml format is recommended.
 
 ## .xml
+The preferred format for colormaps is the native xml description. The default JET colormap (TODO: link after merge) provides further details. TODO: move much of the description in the JET.xml.
+
 Another file type supported allows more customization is a `.xml` file, which contains information about the colormap such as whether it is using absolute or relative scale, and a list of positions and their color value, way in which it will be specified will be discussed more below. If a relative scale is used, then the _value_ field in <position> _value_ </position> can only contains decimal values ranging from 0.0 to 1.0. If an absolute scale is chosen, then the value can be any number. However, the position value can only be in increasing order. Below is a valid `.xml` colormap file that uses relative scale: 
 
+    <?xml version='1.0' encoding='UTF-8'?>
     <colormap position="relative" colorNaN="#000000">
-        <color position="0.0" value="orange">
-        <color position="0.1" value="rgb(255,102,136)">
-        <color position="0.3" value="rgb(100%,50%,50%)">
-        <color position="0.2" value="#f68">
-        <color position="0.3" value="hsl(240,100%,100%">             
+        <color position="0.0" value="orange"/>
+        <color position="0.25" value="rgb(255,102,136)"/>
+        <color position="0.50" value="rgb(100%,50%,50%)"/>
+        <color position="0.75" value="#f68"/>
+        <color position="1.0" value="hsl(240,100%,100%)"/>
     </colormap>
 
 There are many ways to represent a color in the .xml file format. To summarize it supports the following formats:

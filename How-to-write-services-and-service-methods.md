@@ -1,4 +1,4 @@
-TODO: Take anything useful from [[Service]] and remove that page
+TODO: Take anything useful from [[Services]] and remove that page
 
 The simplest way to learn how to write a formula function is to look at the implementation of the [examples](https://github.com/diirt/diirt/tree/master/pvmanager/datasource-sample/src/main/java/org/diirt/datasource/sample/services/math) or the services provided - JDBCservice(LINK!), ExecService(LINK!) and CFService(LINK!).
 

@@ -8,5 +8,6 @@
 
 ### Documentation
 * [[Architecture overview]] - Architecture diagram and high level overview
+* [[Services overview]] - High level description of services and their use
 * [[Examples|http://diirt.org/maven-site/pvmanager-all/datasource-sample/xref/index.html]] - Source code of the examples. The samples module contains several well commented examples for basic to medium uses.
 * [[Javadocs|http://diirt.org/maven-site/apidocs/]] - Reference documentation for all the libraries in the diirt framework.

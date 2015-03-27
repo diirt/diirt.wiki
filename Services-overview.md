@@ -1,4 +1,4 @@
-TODO: Take anything useful from [[Service]] and remove that page
+TODO: Take anything useful from [[Services]] and remove that page
 
 
 ## What is a service

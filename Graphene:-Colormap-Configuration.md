@@ -29,7 +29,7 @@ Also, matlab allows one to customize the colormap before exporting them through 
 While this format provides compatibility with other tools, it does not provide all options. The color used for NaN values cannot be specified and fixed to black. The value associated to a color is always relative to the range specified in the graph. To have greater customization or precision, the .xml format is recommended.
 
 ## .xml
-The preferred format for colormaps is the native xml description. The default [Jet colormap](https://github.com/mjchao/diirt/blob/5f822208e4ce9befdddb24c2455a8d6794b818a3/graphene/graphene/src/main/resources/org/diirt/graphene/JET.xml) provides further details.
+The preferred format for colormaps is the native xml description. The default [JET colormap](https://github.com/mjchao/diirt/blob/5f822208e4ce9befdddb24c2455a8d6794b818a3/graphene/graphene/src/main/resources/org/diirt/graphene/JET.xml) provides further details.
 
 
 

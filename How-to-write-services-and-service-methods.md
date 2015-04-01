@@ -1,29 +1,25 @@
 TODO: Take anything useful from [[Services]] and remove that page
 
-The simplest way to learn how to write a formula function is to look at the implementation of the [examples](https://github.com/diirt/diirt/tree/master/pvmanager/datasource-sample/src/main/java/org/diirt/datasource/sample/services/math) or the services provided - [JDBCservice](https://github.com/diirt/diirt/tree/master/pvmanager/service-jdbc/src/main), [ExecService](https://github.com/diirt/diirt/tree/master/pvmanager/service-exec/src/main) and [CFService](https://github.com/diirt/diirt/tree/master/support/cf/src/main/java/org/diirt/support/cf/service).
+The simplest way to learn how to write a formula function is to look at the implementation of the [examples](https://github.com/diirt/diirt/tree/master/pvmanager/datasource-sample/src/main/java/org/diirt/datasource/sample/services/math) or the services provided: [JDBCservice](https://github.com/diirt/diirt/tree/master/pvmanager/service-jdbc/src/main/java/org/diirt/service/jdbc), [ExecService](https://github.com/diirt/diirt/tree/master/pvmanager/service-exec/src/main/java/org/diirt/service/exec) and [CFService](https://github.com/diirt/diirt/tree/master/support/cf/src/main/java/org/diirt/support/cf/service). 
 
-Each package (e.g. JDBC, Exec, Math, ...) provides a service with an associated set of service methods. Each service method can be *implemented* and *executed* synchronously, asynchronously, or both. A key advantage of services is that both services and service methods are immutable, guaranteeing thread-safety. 
+Each package provides a service with service methods. Service methods can be *implemented* and *executed* both synchronously or asynchronously. Services should be given a ServiceProvider, so that all services may be found in the ServiceRegistry.
 
-Services should be given a ServiceProvider, so that all services may be found in the ServiceRegistry.
+##Types of services
++ [VNumber Math](https://github.com/diirt/diirt/tree/master/pvmanager/datasource-sample/src/main/java/org/diirt/datasource/sample/services/math) - This is an example for a *synchronous service method*. A very simple example.
++ [ChannelFinder](https://github.com/diirt/diirt/tree/master/support/cf/src/main/java/org/diirt/support/cf/service) - This is an example for an *asynchronous service method*. Computation is handled on another thread.
++ [Exec](https://github.com/diirt/diirt/tree/master/pvmanager/service-exec/src/main/java/org/diirt/service/exec) - This service attaches *arguments* for the service execution. Uses command-line parameters, that do not change during execution.
++ [JDBC](https://github.com/diirt/diirt/tree/master/pvmanager/service-jdbc/src/main/java/org/diirt/service/jdbc) - This services uses *resources* (a JDBC data source) to be shared among service methods.
 
-#Implementing a service
+##How to write a service
 When implementing a service, one needs to take the following steps:
-+ Implement a Service Method (actual work/processing of the method)
-+ Implement a Service Provider
-+ Instantiate a service description 
-+ Instantiate service method descriptions, and attach them to the service descrpition
-+ Implement a Service (only if there are shared resources between methods)
++ Implement ServiceMethod: code for actual work/computation
++ Implement ServiceProvider: to register the service
++ Instantiate a ServiceDescription
++ Instantiate a ServiceMethodDescription for each ServiceMethod, add this to the ServiceDescription
++ Implement a service: only if there are shared resources between methods
 
+When implementing a service/service method, you should keep in mind null values, required parameters (service method), and shared resources (attach/close with the service).
 
-
-When implementing a service/service method, you should keep in mind required parameters, null values, and shared resources (should be attached to the service, and should be closed by the service).
-
-##Examples
-Look at the following implementations as examples:
-+ [VNumber Math](https://github.com/diirt/diirt/tree/master/pvmanager/datasource-sample/src/main/java/org/diirt/datasource/sample/services/math): service for arithmetic of VNumbers
-+ [JDBC](https://github.com/diirt/diirt/tree/master/pvmanager/service-jdbc/src/main): service for querying a JDBC datasource: implemented synchronously
-+ [Exec](https://github.com/diirt/diirt/tree/master/pvmanager/service-exec/src/main): service for executing shell commands: implemented synchronously
-+ [ChannelFinder](https://github.com/diirt/diirt/tree/master/support/cf/src/main/java/org/diirt/support/cf/service): service for finding channels: implemented asynchronously
 
 ##Other Resources
 + [Javadocs](http://diirt.org/maven-site/pvmanager-all/datasource-sample/xref/index.html) for service samples

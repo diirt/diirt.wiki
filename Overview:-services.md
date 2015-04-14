@@ -1,6 +1,3 @@
-TODO: Take anything useful from [[Services]] and remove that page
-
-
 ## What is a service
 In the diirt framework, a service allows to retrieve the result of function calls that may result in access to external processes/protocol/databases/network resources/etc. This allows to write complex generic client that access those resources: for example, one institution may write an application that uses the list of operators on shift as accessed from their particular database scheme; another institution may use the same application just by changing the named service used to retrieve the list, adapting it to their database schema or using something else entirely.
 

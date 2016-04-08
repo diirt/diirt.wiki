@@ -1,1 +1,1 @@
-Diirt uses standard maven plugins to perform a release.
+Diirt uses the [maven release plugin](https://maven.apache.org/maven-release/maven-release-plugin/) to perform a release.

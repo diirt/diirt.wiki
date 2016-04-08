@@ -1,0 +1,1 @@
+Diirt uses standard maven plugins to perform a release.

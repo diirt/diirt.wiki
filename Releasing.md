@@ -7,6 +7,6 @@ We still need some work on this, because the `release:perform` goal is aimed at 
 
 **Temporary** fix to release:perform
 
-One of the primary goal for the release perform is to push the p2 repo to s3.
-`git checkout tags/diirt-all-<version>`
-`mvn clean verify -PuploadRepo'
+One of the primary goal for the release perform is to push the p2 repo to s3.  
+`git checkout tags/diirt-all-<version>`  
+`mvn clean verify -PuploadRepo`  
